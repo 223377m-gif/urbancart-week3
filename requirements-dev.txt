@@ -2,3 +2,5 @@
 # Airflow itself runs in Docker: you don't need to pip install it.
 pytest==8.3.4
 psycopg2-binary==2.9.10
+psycopg[binary]==3.3.9  # the driver that PostgresHook uses inside the Airflow image
+tzdata==2025.2          # Windows has no time zone database of its own; zoneinfo needs this
